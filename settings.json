@@ -1,7 +1,7 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "LuxiL_",
+    "username": "HCxNikolas",
     "password": "",
     "type": "offline"
   },
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "Raid#1234"
+      "password": "Nikolas#105"
     },
     "anti-afk": {
       "enabled": true,
@@ -42,10 +42,10 @@
     "max-reconnect-delay": 120000
   },
   "movement": {
-    "enabled": false,
+    "enabled": true,
     "circle-walk": {
       "enabled": true,
-      "radius": 4,
+      "radius": 9999,
       "speed": 3000
     },
     "look-around": {
